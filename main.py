@@ -68,6 +68,6 @@ class Calc(App):
         self.lbl.text = self.triada(self.formula)
         self.formula = ''
 
-
+# THis is just change for testing git log
 if __name__ == "__main__":
     Calc().run()
